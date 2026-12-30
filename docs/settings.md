@@ -58,7 +58,7 @@ Token Plan quotas also exist (Starter 1,500 text requests per 5 h, 15K/week; ima
 
 ### Local adapters (free, offline)
 - STT: faster-whisper / whisper.cpp (Whisper large-v3), AI4Bharat Indic models, Vosk for EN/HI only (no Kannada), Parakeet for English.
-- TTS: Svara, Indic Parler-TTS, AI4Bharat Indic TTS (see `indic-tts-operators (1).pdf`, treat its table as a shortlist).
+- TTS: Svara, Indic Parler-TTS, AI4Bharat Indic TTS (see `reference/indic-tts-operators.pdf`, treat its table as a shortlist).
 - Runs on the RTX 5060 (CUDA) or M4 (Metal). No key; shows model-ready status.
 
 ### Custom OpenAI-compatible endpoint (advanced)

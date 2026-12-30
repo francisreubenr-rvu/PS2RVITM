@@ -46,7 +46,7 @@ class TTS:
 |---|---|---|
 | Svara TTS | GPU (RTX 5060) | Indic voices **(verify)** |
 | Indic Parler-TTS | GPU | **(verify)** |
-| AI4Bharat Indic TTS | local | See `indic-tts-operators (1).pdf` in this folder; its comparison table was partly "from memory", treat as a shortlist |
+| AI4Bharat Indic TTS | local | See `reference/indic-tts-operators.pdf`; its comparison table was partly "from memory", treat as a shortlist |
 | Sarvam Bulbul v3 (TTS) | cloud | **Verified:** `kn-IN`, `hi-IN`, `en-IN`; model `bulbul:v3`; up to 2,500 characters per request; 30+ voices; Rs 30 per 10K characters (beta pricing) so Rs 100 free credit is about 33,000 characters; Starter limit 60 req/min REST, **30 req/min for Bulbul v3**; endpoint `https://api.sarvam.ai/text-to-speech`, header `api-subscription-key` |
 | ElevenLabs free tier | cloud | One secondary source: 10,000 credits per month on free; official page does not state free limits or Kannada/Hindi coverage for the free tier. **Unconfirmed**; also check whether free accounts may use output commercially |
 | Browser SpeechSynthesis | browser | Fallback, quality varies by device/voice pack |
@@ -108,7 +108,7 @@ Borrowed from the suzune dictation project, adapted for multi-language briefs. P
 
 Guardrail: numbers, days and negations in the cleaned text are diffed against the raw transcript; any number added, removed or changed by the cleaner (other than via a stated self-correction) is flagged for owner review.
 
-## 7. Reuse from `voice.md` (N Dial)
+## 7. Reuse from `notes/voice.md` (N Dial)
 
 | Idea | Use here |
 |---|---|
