@@ -2,7 +2,7 @@
 
 GrowIt is the product app (formerly the `PS2-RVITM-rohith` clone of `Rohithadzero/PS2-RVITM`; merged from Rohith's React UI and Francis's FastAPI backend, see `docs/merge.md`). Voice-first marketing campaigns for small businesses. Team: HACKERING 2.0 / Agnes AI India hackathon, problem HR26-AI-02.
 
-Current status, in-flight work and the task list live in `progress.md`. UX plan in `UX-PLAN.md`.
+Current status, in-flight work and the task list live in `docs/notes/progress.md`. UX plan in `docs/notes/UX-PLAN.md`.
 
 ## Run
 

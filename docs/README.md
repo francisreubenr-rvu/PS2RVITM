@@ -1,9 +1,11 @@
-# PS2-RVITM docs (HR26-AI-02: Marketing Campaigns)
+# GrowIt docs (HR26-AI-02: Marketing Campaigns)
 
-"Tell it once": a voice-first campaign studio for small businesses. Source material in the parent folder: `HR26_Problem_Statements_Agnes.pdf`, `PS2PRD.pdf`, `Architecture.pdf`, `indic-tts-operators (1).pdf`, `voice.md`.
+"Tell it once": a voice-first campaign studio for small businesses. Source material is in `reference/`, and working notes from the build are in [notes](notes).
 
 | Doc | What it defines |
 |---|---|
+| [challenge.md](challenge.md) | The hackathon problem, word for word |
+| [how-it-works.md](how-it-works.md) | The voice assistant, approvals, campaign flow, providers and project map |
 | [agent-and-voice.md](agent-and-voice.md) | The agent workflow, the prediction fix, and what to add next in voice and agentic AI |
 | [merge.md](merge.md) | **Read first.** What the merged app kept from each build, screen to API map, known gaps |
 | [prd.md](prd.md) | Problem, user, decisions, scope, P0/P1/P2, success metrics, risks |
